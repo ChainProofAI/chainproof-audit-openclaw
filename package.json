@@ -1,0 +1,28 @@
+{
+  "name": "chainproof-audit",
+  "version": "1.0.0",
+  "description": "OpenClaw hook — streams session events to ChainProof for tamper-evident audit logging",
+  "main": "./dist/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsup index.ts --format esm --dts --clean",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chainproof/sdk": "file:../../sdk"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "license": "MIT"
+}
